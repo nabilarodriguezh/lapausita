@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Pausita · Un mail club de correo postal hecho a mano</title>
+  <meta name="description" content="Recibe cada mes un sobre hecho a mano con carta, actividad, detalle y pegatinas. La pausa que necesitas, por correo postal y sin permanencia.">
+  <meta name="theme-color" content="#C0D6FF">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <!-- Vista previa al compartir (Instagram, WhatsApp...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="La Pausita · Un mail club de correo postal hecho a mano">
+  <meta property="og:description" content="Cada mes, un sobre hecho a mano con carta, actividad, detalle y pegatinas. La pausa que necesitas, por correo postal.">
+  <meta property="og:image" content="https://lapausita.es/assets/og-image.png">
+  <meta property="og:url" content="https://lapausita.es/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,100,0;1,9..144,400..800,100,1&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Formas reutilizables (estrellas, corazones, sobres...) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.8l2.9 6.4 7 .7-5.3 4.7 1.6 6.9L12 16.9l-6.2 3.6 1.6-6.9L2.1 8.9l7-.7z"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 0c1 6.5 3.5 9.5 12 12-8.5 2.5-11 5.5-12 12-1-6.5-3.5-9.5-12-12C8.5 9.5 11 6.5 12 0z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21.3C5.2 16.4 1.5 12.7 1.5 8.1 1.5 5 3.9 2.7 6.9 2.7c2.1 0 3.8 1.1 5.1 3 1.3-1.9 3-3 5.1-3 3 0 5.4 2.3 5.4 5.4 0 4.6-3.7 8.3-10.5 13.2z"/></symbol>
+    <symbol id="i-burst" viewBox="0 0 100 100"><polygon points="50,0 55.74,6.38 62.94,1.7 66.84,9.35 75,6.7 76.79,15.09 85.36,14.64 84.91,23.21 93.3,25 90.65,33.16 98.3,37.06 93.62,44.26 100,50 93.62,55.74 98.3,62.94 90.65,66.84 93.3,75 84.91,76.79 85.36,85.36 76.79,84.91 75,93.3 66.84,90.65 62.94,98.3 55.74,93.62 50,100 44.26,93.62 37.06,98.3 33.16,90.65 25,93.3 23.21,84.91 14.64,85.36 15.09,76.79 6.7,75 9.35,66.84 1.7,62.94 6.38,55.74 0,50 6.38,44.26 1.7,37.06 9.35,33.16 6.7,25 15.09,23.21 14.64,14.64 23.21,15.09 25,6.7 33.16,9.35 37.06,1.7 44.26,6.38"/></symbol>
+    <symbol id="i-envelope" viewBox="0 0 48 34"><rect x="2" y="2" width="44" height="30" rx="4" fill="#fff" stroke="currentColor" stroke-width="3"/><path d="M3 4l21 15L45 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M24 22.5c-3-2.2-5-3.9-5-6 0-1.4 1.1-2.5 2.5-2.5 1 0 1.9.6 2.5 1.5.6-.9 1.5-1.5 2.5-1.5 1.4 0 2.5 1.1 2.5 2.5 0 2.1-2 3.8-5 6z" fill="#FF7FB8"/></symbol>
+    <symbol id="i-flower" viewBox="0 0 40 40"><g fill="currentColor"><circle cx="20" cy="9" r="8"/><circle cx="31" cy="17" r="8"/><circle cx="27" cy="30" r="8"/><circle cx="13" cy="30" r="8"/><circle cx="9" cy="17" r="8"/></g><circle cx="20" cy="20" r="5.5" fill="#F7E594"/></symbol>
+    <clipPath id="clip-scallop" clipPathUnits="objectBoundingBox"><path d="M0.955,0.5 A0.0726,0.0726 0 0 1 0.9327,0.6406 A0.0726,0.0726 0 0 1 0.8681,0.7674 A0.0726,0.0726 0 0 1 0.7674,0.8681 A0.0726,0.0726 0 0 1 0.6406,0.9327 A0.0726,0.0726 0 0 1 0.5,0.955 A0.0726,0.0726 0 0 1 0.3594,0.9327 A0.0726,0.0726 0 0 1 0.2326,0.8681 A0.0726,0.0726 0 0 1 0.1319,0.7674 A0.0726,0.0726 0 0 1 0.0673,0.6406 A0.0726,0.0726 0 0 1 0.045,0.5 A0.0726,0.0726 0 0 1 0.0673,0.3594 A0.0726,0.0726 0 0 1 0.1319,0.2326 A0.0726,0.0726 0 0 1 0.2326,0.1319 A0.0726,0.0726 0 0 1 0.3594,0.0673 A0.0726,0.0726 0 0 1 0.5,0.045 A0.0726,0.0726 0 0 1 0.6406,0.0673 A0.0726,0.0726 0 0 1 0.7674,0.1319 A0.0726,0.0726 0 0 1 0.8681,0.2326 A0.0726,0.0726 0 0 1 0.9327,0.3594 A0.0726,0.0726 0 0 1 0.955,0.5 Z"/></clipPath>
+  </defs>
+</svg>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- 3.1 Cinta superior: el texto lo pone script.js según el día -->
+<div class="cinta" aria-label="Avisos">
+  <div class="cinta__pista" id="cinta"></div>
+</div>
+
+<!-- 3.2 Menú -->
+<header class="cabecera" id="cabecera">
+  <div class="cabecera__in">
+    <a class="marca" href="#inicio" aria-label="La Pausita, ir al inicio">
+      <img class="marca__nube" src="assets/nube-240.png" alt="" width="240" height="233">
+      <span class="marca__texto">
+        <span class="wm wm--lapausita" aria-hidden="true"></span>
+        <span class="wm wm--mailclub" aria-hidden="true"></span>
+      </span>
+    </a>
+
+    <nav class="menu" id="menu" aria-label="Menú principal">
+      <ul>
+        <li><a href="#este-mes">La Pausita de este mes</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#el-sobre">El sobre</a></li>
+        <li><a href="#archivo">Archivo de sobres</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#dudas">Dudas</a></li>
+        <li><a href="#carta">¿Me escribes una carta?</a></li>
+        <li class="menu__cuenta"><a href="#" data-enlace="cuenta">Mi cuenta</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn--cereza btn--sm cabecera__cta" href="#planes">Quiero mi pausita</a>
+
+    <button class="hamburguesa" id="hamburguesa" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- 3.3 Portada -->
+  <section class="portada festoneado-abajo" id="inicio" style="--fest:#C0D6FF">
+    <div class="portada__in contenedor">
+      <div class="portada__arte">
+        <svg class="pegatina pegatina--estrella" style="--r:-12deg; top:4%; left:4%" aria-hidden="true"><use href="#i-star"/></svg>
+        <svg class="pegatina pegatina--corazon" style="--r:14deg; top:56%; right:-2%" aria-hidden="true"><use href="#i-heart"/></svg>
+        <svg class="pegatina pegatina--sobre" style="--r:-8deg; bottom:18%; left:-2%" aria-hidden="true"><use href="#i-envelope"/></svg>
+        <svg class="pegatina pegatina--flor" style="--r:10deg; bottom:6%; right:6%" aria-hidden="true"><use href="#i-flower"/></svg>
+        <svg class="pegatina pegatina--brillo" style="--r:0deg; top:36%; left:-4%" aria-hidden="true"><use href="#i-sparkle"/></svg>
+        <span class="etiqueta-hola" aria-hidden="true">¡hola!</span>
+        <img class="portada__nube" src="assets/nube-700.png" width="700" height="680"
+             alt="La nube de La Pausita: una nube sonriente con los ojos cerrados que saluda con la mano y lleva botas rosas con estrellas">
+      </div>
+
+      <div class="portada__texto">
+        <p class="pretitulo">el sobre de este mes ya está aquí</p>
+        <h1 class="titulo-xl">La <em>pausa</em> que necesitas llega cada mes <span class="subrayado">a tu puerta</span></h1>
+
+        <p class="portada__parrafo">Cada mes te escribo, dibujo y envío un sobre con cosas pequeñas y bonitas.</p>
+
+        <p class="portada__frase">Un club de correo de verdad para quienes echan de menos recibir algo que no sea una notificación.</p>
+
+        <div class="portada__botones">
+          <a class="btn btn--cereza" href="#planes">Quiero mi pausita</a>
+          <a class="btn btn--linea" href="#el-sobre">¿Qué trae el sobre?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.12 Este mes -->
+  <section class="seccion este-mes" id="este-mes">
+    <div class="contenedor">
+      <header class="cabeza">
+        <p class="kicker">abre el sobre</p>
+        <h2 class="titulo-l">La Pausita de <em data-mes-mostrado></em></h2>
+        <p class="cabeza__texto">Mira lo que hay dentro del sobre de <span data-mes-mostrado></span>. Toca cada cosita para descubrirla.</p>
+      </header>
+
+      <div class="escena">
+        <!-- Foto del sobre del mes con puntos pulsables. Los puntos, las fotos y los textos se cambian en script.js (ESTE_MES).
+             Primero se ve el sobre cerrado; al tocarlo se abre y aparece todo lo que trae. -->
+        <div class="escena__mesa">
+          <button class="sobre-cerrado" id="sobre-cerrado" type="button" aria-label="Abrir el sobre de diciembre">
+            <img src="assets/diciembre/sobre-cerrado.png" alt="Sobre granate cerrado con la pegatina de La Pausita" width="820" height="582">
+            <span class="sobre-cerrado__aviso">¡toca para abrirlo!</span>
+          </button>
+          <figure class="escena__lienzo" id="escena-lienzo" hidden>
+            <img class="escena__foto" id="escena-foto" src="assets/diciembre/sobre-abierto.jpg" width="707" height="1000"
+                 alt="El sobre de diciembre abierto: una carta, una postal ilustrada, una tarjeta de preguntas, una receta ilustrada, un dibujo para pintar y pegatinas navideñas">
+            <div class="escena__puntos" id="escena-puntos"></div>
+          </figure>
+        </div>
+
+        <div class="escena__panel">
+          <div class="chips" id="chips" role="tablist" aria-label="Qué hay dentro del sobre"></div>
+          <article class="ficha" id="ficha" role="tabpanel" aria-live="polite">
+            <p class="ficha__num"></p>
+            <p class="ficha__primera" hidden>solo en tu primer sobre</p>
+            <div class="ficha__foto"><img alt="" width="760" height="760"></div>
+            <h3 class="ficha__titulo"></h3>
+            <p class="ficha__texto"></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.3 bis El sobre -->
+  <section class="seccion el-sobre festoneado-arriba" id="el-sobre" style="--fest:#FFD5FB">
+    <div class="contenedor">
+      <header class="cabeza">
+        <p class="kicker">cuatro cositas</p>
+        <h2 class="titulo-l">El <em>sobre</em></h2>
+        <p class="cabeza__texto">Cada mes te preparo a mano un sobre con cuatro cositas para que puedas parar un rato: algo para leer, algo para hacer, algo para guardar y algo para pegar. Cambian todos los meses, así que siempre hay algo nuevo.</p>
+      </header>
+
+      <div class="tarjetas-sobre">
+        <article class="tsobre" style="--bg:#FFD5FB; --r:-2deg">
+          <div class="tsobre__foto">
+            <img src="assets/sobre/carta.jpg" alt="Carta de La Pausita en papel de rayas azules, con el sello de la nube y firmada por Nabila" width="432" height="560" loading="lazy">
+          </div>
+          <div class="tsobre__texto">
+            <p class="tsobre__para">algo para leer</p>
+            <h3>Carta personal</h3>
+            <p>Cada mes te escribo una carta contándote una reflexión, algo que me ronda la cabeza o algo que me haya ocurrido. También te recomiendo alguna cosita que me haya gustado ese mes (un libro, una canción, una película, una receta…).</p>
+          </div>
+        </article>
+
+        <article class="tsobre" style="--bg:#D0E86E; --r:1.5deg">
+          <div class="tsobre__foto">
+            <img src="assets/sobre/actividad.png" alt="Sopa de letras de La Pausita con las palabras pausa, carta, estrella y nube" width="409" height="560" loading="lazy">
+          </div>
+          <div class="tsobre__texto">
+            <p class="tsobre__para">algo para hacer</p>
+            <h3>Actividad</h3>
+            <p>Un ratito para ti, para usar las manos y desconectar de las pantallas: sudokus, crucigramas, manualidades, actividades creativas o de reflexión…</p>
+          </div>
+        </article>
+
+        <article class="tsobre" style="--bg:#F7E594; --r:-1deg">
+          <div class="tsobre__foto">
+            <img src="assets/sobre/detalle.png" alt="Ruleta de colores ilustrada con corazones, estrellas y la nube de La Pausita en el centro" width="509" height="560" loading="lazy">
+          </div>
+          <div class="tsobre__texto">
+            <p class="tsobre__para">algo para guardar</p>
+            <h3>Detalle creativo</h3>
+            <p>Un detalle creado e ilustrado por mí.</p>
+          </div>
+        </article>
+
+        <article class="tsobre" style="--bg:#C0D6FF; --r:2deg">
+          <div class="tsobre__foto">
+            <img src="assets/sobre/pegatinas.png" alt="Lámina de pegatinas: estrellas, un sobre, la nube de La Pausita, una flor y un caracol" width="560" height="521" loading="lazy">
+          </div>
+          <div class="tsobre__texto">
+            <p class="tsobre__para">algo para pegar</p>
+            <h3>Pegatinas</h3>
+            <p>Pegatinas nuevas cada mes para decorar tus libretas, tu botella, tu Kindle o lo que quieras. Están ilustradas y hechas con mucho cariño por mí. También recibirás una pegatina pequeña para añadirla a tu tarjeta de miembro.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Primer sobre + tarjeta de miembro -->
+      <div class="primer-sobre">
+        <div class="primer-sobre__texto">
+          <p class="kicker">solo la primera vez</p>
+          <h3 class="titulo-m">Primer sobre y <em>tarjeta de miembro</em></h3>
+          <p>Solo con tu primera Pausita: además de todo lo anterior, con tu primera carta recibirás tu tarjeta de miembro y una carta de bienvenida.</p>
+          <p>Cada mes llega una mini pegatina del logo para que la pegues en tu tarjeta. Si completas los 12 meses (aunque no sean seguidos), me pondré en contacto contigo para agradecértelo con un detalle.</p>
+          <p class="nota-mini">Pasa el ratón (o toca) por los sellos ✦</p>
+        </div>
+
+        <div class="tarjeta-miembro" aria-label="Tarjeta de miembro con 12 huecos para pegatinas">
+          <p class="tarjeta-miembro__titulo">Tu colección de pausitas</p>
+          <p class="tarjeta-miembro__sub">Colecciona una pausita cada mes. ¡Al completar los 12 sellos, recibe un regalo!</p>
+          <ol class="sellos" id="sellos"></ol>
+          <p class="tarjeta-miembro__gracias"><img src="assets/nube-240.png" alt="" width="240" height="233"> Gracias por regalarte un momento para ti cada mes</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.4 Por qué existe -->
+  <section class="seccion porque rayas-borde" id="por-que">
+    <div class="contenedor contenedor--estrecho">
+      <div class="porque__adorno" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><use href="#i-burst"/></svg>
+        <img src="assets/nube-240.png" alt="" width="240" height="233">
+      </div>
+      <p class="kicker">por qué existe La Pausita</p>
+      <p class="porque__texto">Pasamos tantas horas mirando pantallas que se nos olvida lo bien que sienta crear con las manos. Antes dibujábamos, escribíamos cartas y pegábamos pegatinas durante horas. Este club es una invitación a volver ahí, aunque sea una vez al mes. El mundo actual nos pide estar siempre produciendo; este sobre te pide lo contrario: <em>parar, abrirlo y disfrutar.</em></p>
+      <p class="porque__firma">Es la pausa que necesitas.</p>
+    </div>
+  </section>
+
+  <!-- 3.5 Cómo funciona -->
+  <section class="seccion como" id="como-funciona">
+    <div class="contenedor">
+      <header class="cabeza cabeza--caja">
+        <p class="kicker">paso a paso</p>
+        <h2 class="titulo-l">Cómo <em>funciona</em></h2>
+        <p class="cabeza__texto">Te apuntas una vez y cada mes llega un sobre nuevo a tu buzón. Cancela cuando quieras.</p>
+      </header>
+
+      <ol class="pasos">
+        <li class="paso" style="--bg:#FFD5FB">
+          <span class="paso__num">1</span>
+          <h3>Elige tu pausita</h3>
+          <p>Elige el plan mensual y suscríbete en un momento.</p>
+        </li>
+        <li class="paso" style="--bg:#F7E594">
+          <span class="paso__num">2</span>
+          <h3>Suscríbete del 1 al 15</h3>
+          <p>Las suscripciones están abiertas del día 1 al 15 de cada mes.</p>
+        </li>
+        <li class="paso" style="--bg:#C0D6FF">
+          <span class="paso__num">3</span>
+          <h3>Disfruta</h3>
+          <p>Te envío tu sobre lo antes posible y la suscripción se renueva sola el día 1 si no cancelas. Cada mes, un sobre nuevo y una pausa muy necesaria.</p>
+        </li>
+      </ol>
+
+      <p class="nota-caja">El plan mensual se renueva automáticamente el día 1 de cada mes. Cancela cuando quieras desde tu cuenta, antes del día 1. Los sobres se envían lo antes posible; la llegada está sujeta a los plazos y posibles retrasos de Correos.</p>
+    </div>
+  </section>
+
+  <!-- 3.6 Planes -->
+  <section class="seccion planes festoneado-arriba" id="planes" style="--fest:#FFF8EC">
+    <div class="contenedor">
+      <header class="cabeza">
+        <p class="kicker">tu suscripción</p>
+        <h2 class="titulo-l">Elige tu <em>pausita</em></h2>
+        <p class="cabeza__texto">Elige cómo quieres recibirla. El plan mensual se renueva cada mes y puedes cancelar cuando quieras.</p>
+      </header>
+
+      <div class="planes__lista" role="radiogroup" aria-label="Planes">
+        <article class="plan is-elegido" data-plan="mensual" role="radio" aria-checked="true" tabindex="0" style="--bg:#FFD5FB">
+          <p class="plan__nombre">Cada mes</p>
+          <p class="plan__precio"><span>12,95 €</span>/mes</p>
+          <p class="plan__detalle">se renueva solo</p>
+          <ul>
+            <li>Un sobre nuevo cada mes</li>
+            <li>Cancela o pausa cuando quieras</li>
+            <li>Tarjeta de miembro en tu primer sobre</li>
+          </ul>
+        </article>
+        <article class="plan plan--pronto" data-plan="pack" role="radio" aria-checked="false" aria-disabled="true" tabindex="-1" style="--bg:#D0E86E">
+          <span class="plan__sello">¡muy pronto!</span>
+          <p class="plan__nombre">Pack 3 meses</p>
+          <p class="plan__precio"><span>Próximamente</span></p>
+          <p class="plan__detalle">pago único, sin renovación</p>
+          <ul>
+            <li>Tres sobres, uno cada mes</li>
+            <li>Cuentan para tus 12 meses</li>
+            <li>Tarjeta de miembro en tu primer sobre</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="aviso-renovacion">Puedes suscribirte del día 1 al 15 de cada mes. La renovación se cobra automáticamente el día 1 de cada mes; si no quieres que se te cobre, cancela desde tu cuenta antes de ese día. Envíos solo a España. Precios con impuestos incluidos.</p>
+
+      <div class="planes__cta">
+        <a class="btn btn--cereza btn--xl" id="cta-plan" href="#" data-cuando="abierto">Quiero mi pausita</a>
+        <p class="planes__cerrado" data-cuando="cerrado">Las suscripciones abren del día 1 al 15 de cada mes. ¡Te espero el día 1!</p>
+      </div>
+
+      <div class="caja-rosa">
+        <svg class="caja-rosa__corazon" aria-hidden="true"><use href="#i-heart"/></svg>
+        <p>Cada mes te escribo, dibujo y envío una carta. <span>Suscripciones abiertas del día 1 al 15 de cada mes.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.13 Archivo de sobres -->
+  <section class="seccion archivo festoneado-arriba" id="archivo" style="--fest:#C0D6FF">
+    <div class="contenedor">
+      <header class="cabeza">
+        <p class="kicker">mes a mes</p>
+        <h2 class="titulo-l">Archivo de <em>sobres</em></h2>
+        <p class="cabeza__texto">Un paseo por los sobres anteriores.</p>
+      </header>
+      <div class="galeria" id="galeria"></div>
+    </div>
+  </section>
+
+  <!-- 3.7 Sobre mí -->
+  <section class="seccion sobre-mi" id="sobre-mi">
+    <div class="contenedor sobre-mi__in">
+      <div class="sobre-mi__fotos">
+        <!-- Hueco para la foto de Nabila: sustituir la imagen por <img src="assets/nabila.jpg" alt="Nabila, creadora de La Pausita"> -->
+        <figure class="foto-festoneada">
+          <img src="assets/nube-700.png" alt="La nube de La Pausita saludando" width="700" height="680">
+        </figure>
+        <span class="sobre-mi__encantada">¡encantada!</span>
+        <svg class="pegatina pegatina--estrella" style="--r:10deg; top:0; right:6%" aria-hidden="true"><use href="#i-star"/></svg>
+        <svg class="pegatina pegatina--corazon" style="--r:-12deg; bottom:8%; left:2%" aria-hidden="true"><use href="#i-heart"/></svg>
+      </div>
+      <div class="sobre-mi__texto">
+        <p class="kicker">Hola, soy Nabila</p>
+        <h2 class="titulo-l">Quién está detrás de <em>La Pausita</em></h2>
+        <div class="dos-columnas">
+          <p>Hace un tiempo me di cuenta de que pasaba más horas mirando el móvil que creando cosas con las manos. Echaba de menos dibujar, escribir cartas y pegar pegatinas en todo, como cuando era pequeña y no hacía falta que nadie lo viera ni que estuviera perfecto para disfrutarlo.</p>
+          <p>Así nació La Pausita: cada mes dibujo, escribo y preparo a mano un sobre con una carta personal, una actividad, un detalle y pegatinas. Es mi forma de volver a crear, como cuando era pequeña, y de invitarte a venir conmigo.</p>
+        </div>
+        <p class="sobre-mi__cierre">Si estás aquí, quizá tú también necesites una pausa. Bienvenida.</p>
+        <a class="btn btn--cereza" href="#planes">Quiero mi pausita</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.8 Dudas -->
+  <section class="seccion dudas festoneado-arriba" id="dudas" style="--fest:#FFF8EC">
+    <div class="contenedor contenedor--medio">
+      <header class="cabeza">
+        <p class="kicker">preguntas frecuentes</p>
+        <h2 class="titulo-l"><em>Dudas</em></h2>
+      </header>
+
+      <div class="acordeon">
+        <details><summary>¿Cuándo puedo suscribirme?</summary><p>Del día 1 al 15 de cada mes. A partir del 16 las suscripciones se cierran y vuelven a abrir el día 1 del mes siguiente.</p></details>
+        <details><summary>¿Cuándo llega mi sobre?</summary><p>Envío los sobres lo antes posible. La llegada está sujeta a los plazos y posibles retrasos de Correos.</p></details>
+        <details><summary>¿Qué lleva el sobre?</summary><p>Una carta personal, una actividad para desconectar, un detalle creativo y pegatinas. Todo hecho por mí y cambia cada mes.</p></details>
+        <details><summary>¿Qué lleva el primer sobre?</summary><p>Todo lo de cada mes, más tu tarjeta de miembro y una carta de bienvenida.</p></details>
+        <details><summary>¿La suscripción se renueva sola?</summary><p>Sí. El plan mensual se renueva automáticamente el día 1 de cada mes. Cancelas cuando quieras.</p></details>
+        <details><summary>¿Cuándo se cobra?</summary><p>El primer pago se cobra al suscribirte (puedes hacerlo del día 1 al 15 de cada mes). Después, la renovación se cobra el día 1 de cada mes. Si no quieres que se te cobre el mes siguiente, cancela desde tu cuenta antes del día 1.</p></details>
+        <details><summary>¿Cómo cancelo?</summary><p>Desde tu cuenta, cuando quieras. Para que no se te cobre el mes siguiente, cancela antes del día 1.</p></details>
+        <details><summary>¿Puedo pausar y volver?</summary><p>¡Claro! Solo ten en cuenta que la tarjeta de miembro llega únicamente la primera vez.</p></details>
+        <details><summary>¿Cómo cambio mi dirección?</summary><p>Desde tu cuenta. Hazlo antes del día 1 para que el siguiente sobre te llegue a la nueva dirección.</p></details>
+        <details><summary>¿Hacen envíos fuera de España?</summary><p>De momento no, ¡quizás más adelante!</p></details>
+        <details><summary>¿Qué pasa si mi sobre no llega?</summary><p>¿No te ha llegado tu sobre? Si ves que tarda demasiado, escríbeme a <a href="mailto:lapausitamailclub@gmail.com">lapausitamailclub@gmail.com</a> y buscamos una solución.</p></details>
+        <details><summary>¿Qué pasa si cumplo un año en el club?</summary><p>Si completas los 12 meses (aunque no sean seguidos), me pondré en contacto contigo para agradecértelo con un detalle.</p></details>
+      </div>
+
+      <p class="dudas__mas">¿Sigues con dudas? <a href="mailto:lapausitamailclub@gmail.com">Escríbeme</a></p>
+    </div>
+  </section>
+
+  <!-- 3.14 Escríbeme una carta -->
+  <section class="seccion carta-sec" id="carta">
+    <div class="contenedor contenedor--medio">
+      <header class="cabeza">
+        <p class="kicker">tu opinión</p>
+        <h2 class="titulo-l">¿Me escribes una <em>carta</em>?</h2>
+        <p class="cabeza__texto">Ya sabes que me gustan las cartas, así que me encantaría saber qué te ha parecido; tu opinión me ayuda a hacer mejores los sobres. Cuéntame lo que quieras, te leo.</p>
+      </header>
+
+      <div class="sobre-carta" id="sobre-carta">
+        <form class="papel" id="form-carta">
+          <img class="sello" src="assets/sello.png" alt="" aria-hidden="true" width="312" height="400">
+
+          <label class="papel__saludo" for="carta-texto">Querida Nabila,</label>
+          <textarea id="carta-texto" name="carta" rows="6" placeholder="Te escribo porque…"></textarea>
+
+          <div class="papel__campo">
+            <label for="carta-gusto">Lo que más me gustó:</label>
+            <input id="carta-gusto" name="gusto" type="text">
+          </div>
+          <div class="papel__campo">
+            <label for="carta-cambio">Lo que cambiaría:</label>
+            <input id="carta-cambio" name="cambio" type="text">
+          </div>
+          <div class="papel__campo papel__firma">
+            <label for="carta-nombre">Con cariño,</label>
+            <input id="carta-nombre" name="nombre" type="text" autocomplete="given-name" placeholder="tu nombre (opcional)">
+          </div>
+
+          <fieldset class="papel__privacidad">
+            <legend class="oculto">¿Puedo publicar tu carta?</legend>
+            <label><input type="radio" name="publica" value="privada" checked> Esta carta es solo para ti.</label>
+            <label><input type="radio" name="publica" value="publica"> Puedes publicarla en la web.</label>
+          </fieldset>
+
+          <p class="nota-mini">Usaré tu carta solo para mejorar el club y conocernos mejor. Si marcas que puedo publicarla, lo haré solo con tu nombre de pila. Tu carta me llegará directamente a mi correo.</p>
+
+          <button class="btn btn--cereza btn--xl papel__enviar" type="submit">Enviar mi carta</button>
+        </form>
+        <div class="solapa" aria-hidden="true"></div>
+        <div class="carta-enviada" role="status" hidden>
+          <p class="titulo-m">¡Gracias por tu <em>carta</em>!</p>
+          <p class="carta-enviada__ok">Ya me ha llegado. Te leo con muchísimo cariño ♥</p>
+          <p class="carta-enviada__fallo" hidden>No he podido enviarla desde aquí, así que se ha abierto tu correo con la carta preparada. Si no, escríbeme a <a href="mailto:lapausitamailclub@gmail.com">lapausitamailclub@gmail.com</a>.</p>
+          <button class="btn btn--linea btn--sm" type="button" id="otra-carta">Escribir otra</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 3.9 Pie -->
+<footer class="pie festoneado-arriba" style="--fest:#B5185F">
+  <div class="contenedor pie__in">
+    <div class="pie__marca">
+      <img src="assets/nube-700.png" alt="" width="120" height="117">
+      <span class="wm wm--lapausita" aria-hidden="true"></span>
+      <p class="oculto">La Pausita Mail Club</p>
+      <p>Pequeñas pausas por correo postal. Mail club de correspondencia física. Hecho a mano y enviado con cariño.</p>
+    </div>
+    <nav class="pie__col" aria-label="El club">
+      <p class="pie__tit">El club</p>
+      <a href="#este-mes">La Pausita de este mes</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#planes">Planes</a>
+      <a href="#archivo">Archivo de sobres</a>
+      <a href="#dudas">Dudas</a>
+    </nav>
+    <nav class="pie__col" aria-label="Legal">
+      <p class="pie__tit">Legal</p>
+      <a href="#" data-pendiente>Aviso legal</a>
+      <a href="#" data-pendiente>Política de privacidad</a>
+      <a href="#" data-pendiente>Política de cookies</a>
+      <a href="#" data-pendiente>Condiciones de suscripción</a>
+      <a href="#" data-pendiente>Envíos y devoluciones</a>
+    </nav>
+    <div class="pie__col">
+      <p class="pie__tit">Hablemos</p>
+      <a href="mailto:lapausitamailclub@gmail.com">lapausitamailclub@gmail.com</a>
+      <a href="#" data-enlace="instagram">Instagram</a>
+      <a href="#" data-enlace="cuenta">Mi cuenta</a>
+    </div>
+  </div>
+  <p class="pie__copy">© 2026 La Pausita Mail Club</p>
+</footer>
+
+<div class="aviso-flotante" id="aviso" role="status" aria-live="polite" hidden></div>
+
+<!-- Tarjeta 3D que sale del sobre al tocar cada número de "La Pausita de este mes" -->
+<div class="flotante" id="flotante" role="dialog" aria-modal="true" aria-labelledby="flotante-titulo" hidden>
+  <div class="flotante__escena">
+    <article class="flotante__tarjeta" id="flotante-tarjeta">
+      <button class="flotante__cerrar" type="button" aria-label="Cerrar">×</button>
+      <p class="flotante__num"></p>
+      <p class="flotante__primera" hidden>solo en tu primer sobre</p>
+      <div class="flotante__foto"><img alt=""></div>
+      <h3 class="flotante__titulo" id="flotante-titulo"></h3>
+      <p class="flotante__texto"></p>
+      <div class="flotante__nav">
+        <button class="flotante__flecha" type="button" data-dir="-1" aria-label="Anterior">‹</button>
+        <button class="flotante__flecha" type="button" data-dir="1" aria-label="Siguiente">›</button>
+      </div>
+    </article>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
