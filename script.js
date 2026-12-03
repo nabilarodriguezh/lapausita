@@ -20,9 +20,9 @@ const CONFIG = {
   // [PENDIENTE] enlaces de Shopify: producto de la suscripción mensual, pack de 3 meses (cuando se active),
   // cuenta de clienta e Instagram
   enlaces: {
-    mensual: "",
-    pack: "",
-    cuenta: "",
+    mensual: "https://csujba-mw.myshopify.com/products/suscripcion-mensual-la-pausita-mail-club",
+    pack: "",   // [PENDIENTE] cuando se active el pack de 3 meses
+    cuenta: "https://shopify.com/109908689237/account",
     instagram: "https://www.instagram.com/lapausita.mailclub/",
   },
 
